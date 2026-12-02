@@ -101,21 +101,23 @@
 
 <br />
 
-<!-- ───────────── Pinned repos (auto light / dark) ───────────── -->
-<p align="center">
-  <a href="https://github.com/little-starts/ccw-launcher-V2">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=little-starts&repo=ccw-launcher-V2&theme=transparent&hide_border=true&title_color=a78bfa&text_color=c9d1d9&icon_color=a78bfa" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=little-starts&repo=ccw-launcher-V2&theme=transparent&hide_border=true&title_color=7c3aed&text_color=57606a&icon_color=7c3aed" alt="ccw-launcher-V2" />
-    </picture>
-  </a>
-  <a href="https://github.com/little-starts/gandi-plugins">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=little-starts&repo=gandi-plugins&theme=transparent&hide_border=true&title_color=a78bfa&text_color=c9d1d9&icon_color=a78bfa" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=little-starts&repo=gandi-plugins&theme=transparent&hide_border=true&title_color=7c3aed&text_color=57606a&icon_color=7c3aed" alt="gandi-plugins" />
-    </picture>
-  </a>
-</p>
+<!-- ───────────── Pinned repos ───────────── -->
+<table align="center">
+  <tr>
+    <td width="340" valign="top">
+      <a href="https://github.com/little-starts/ccw-launcher-V2"><b>📦 ccw-launcher-V2</b></a><br />
+      <sub>CCW 启动器 V2 · 更轻量的桌面启动体验</sub><br /><br />
+      <img src="https://img.shields.io/github/stars/little-starts/ccw-launcher-V2?style=flat-square&color=8B7CF6&logo=github" alt="ccw-launcher-V2 stars" />
+      <img src="https://img.shields.io/github/forks/little-starts/ccw-launcher-V2?style=flat-square&color=6E7681" alt="ccw-launcher-V2 forks" />
+    </td>
+    <td width="340" valign="top">
+      <a href="https://github.com/little-starts/gandi-plugins"><b>🧩 gandi-plugins</b></a><br />
+      <sub>Gandi / Scratch 生态插件与扩展合集</sub><br /><br />
+      <img src="https://img.shields.io/github/stars/little-starts/gandi-plugins?style=flat-square&color=8B7CF6&logo=github" alt="gandi-plugins stars" />
+      <img src="https://img.shields.io/github/forks/little-starts/gandi-plugins?style=flat-square&color=6E7681" alt="gandi-plugins forks" />
+    </td>
+  </tr>
+</table>
 
 <br />
 
@@ -123,21 +125,7 @@
 <p align="center"><sub><samp>📊 github stats</samp></sub></p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=little-starts&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=a78bfa&text_color=c9d1d9&icon_color=a78bfa&ring_color=a78bfa" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=little-starts&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=7c3aed&text_color=57606a&icon_color=7c3aed&ring_color=7c3aed" alt="GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=little-starts&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=a78bfa&text_color=c9d1d9" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=little-starts&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=7c3aed&text_color=57606a" alt="Top languages" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=little-starts&bg_color=00000000&color=c9d1d9&line=a78bfa&point=e6edf3&area=true&area_color=a78bfa&hide_border=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=little-starts&bg_color=00000000&color=57606a&line=7c3aed&point=1f2328&area=true&area_color=7c3aed&hide_border=true" alt="Contribution graph" />
-  </picture>
+  <img src="https://streak-stats.demolab.com?user=little-starts&theme=transparent&hide_border=true&ring=8B7CF6&fire=8B7CF6&currStreakLabel=8B7CF6&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=6E7681" alt="GitHub Streak" />
 </p>
 
 <br />
