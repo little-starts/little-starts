@@ -18,9 +18,6 @@
 <p align="center">
   <a href="https://witcat.org.cn"><img src="https://img.shields.io/badge/witcat.org.cn-8B7CF6?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://www.ccw.site/student/6173f57f48cf8f4796fc860e"><img src="https://img.shields.io/badge/CCW%20%E4%B8%BB%E9%A1%B5-8B7CF6?style=flat-square&logo=scratch&logoColor=white" alt="CCW Profile" /></a>
-  <a href="https://github.com/little-starts?tab=followers"><img src="https://img.shields.io/github/followers/little-starts?style=flat-square&label=followers&color=8B7CF6&logo=github" alt="Followers" /></a>
-  <a href="https://github.com/little-starts?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/little-starts?style=flat-square&label=stars&color=8B7CF6&logo=githubsponsors&logoColor=white" alt="Stars" /></a>
-  <img src="https://komarev.com/ghpvc/?username=little-starts&style=flat-square&color=8B7CF6&label=views" alt="Profile views" />
 </p>
 
 <br />
